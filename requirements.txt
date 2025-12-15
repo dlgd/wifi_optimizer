@@ -1,0 +1,6 @@
+# WiFi Optimizer - Python Dependencies
+# This project uses only Python standard library modules
+# No external dependencies required
+
+# The following system package is required:
+# - iw (install via: sudo apt-get install iw)
